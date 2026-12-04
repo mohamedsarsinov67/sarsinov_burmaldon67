@@ -1,0 +1,10 @@
+﻿using CalculationLib.dll;
+var calc = new Class1();
+double result = calc.Add(2.5, 3.7);
+double result1 = calc.Subtract(8.7, 3.7);
+double result2 = calc.Multiply(2.5, 10.0);
+double result3 = calc.Divide(37.0, 3.7); 
+Console.WriteLine(result);
+Console.WriteLine(result1);
+Console.WriteLine(result2);
+Console.WriteLine(result3);

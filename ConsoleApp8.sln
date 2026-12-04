@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp8", "ConsoleApp8.csproj", "{F6A2BCBD-B90C-498B-AA55-BB4053F11160}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CalculationLib.dll", "..\CalculationLib.dll\CalculationLib.dll.csproj", "{AB854412-DAB4-4D0C-8232-279D2940C11A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F6A2BCBD-B90C-498B-AA55-BB4053F11160}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F6A2BCBD-B90C-498B-AA55-BB4053F11160}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F6A2BCBD-B90C-498B-AA55-BB4053F11160}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F6A2BCBD-B90C-498B-AA55-BB4053F11160}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AB854412-DAB4-4D0C-8232-279D2940C11A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB854412-DAB4-4D0C-8232-279D2940C11A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB854412-DAB4-4D0C-8232-279D2940C11A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB854412-DAB4-4D0C-8232-279D2940C11A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A27B96FF-CA71-4C52-94C4-C1C3F25889F5}
+	EndGlobalSection
+EndGlobal
